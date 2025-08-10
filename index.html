@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FireMail Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>FireMail</h1>
+      <p>E-mail temporário — inspirado no firemail.com.br</p>
+    </header>
+
+    <section class="controls">
+      <button id="btnGen">Gerar Aleatório</button>
+      <button id="btnCreateCustom">Criar (custom)</button>
+    </section>
+
+    <section class="address-card" id="addressCard" hidden>
+      <div class="email-display">
+        <span id="emailText"></span>
+        <button id="btnCopy">Copiar</button>
+        <button id="btnQR">QR</button>
+        <button id="btnShare">Compartilhar</button>
+      </div>
+    </section>
+
+    <section class="inbox">
+      <h2>Caixa de Entrada</h2>
+      <div id="inboxList">Nenhuma caixa selecionada</div>
+    </section>
+  </main>
+
+  <!-- modal QR -->
+  <div id="qrModal" class="modal" hidden>
+    <div class="modal-content">
+      <span id="qrImage"></span>
+      <button id="closeQr">Fechar</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
